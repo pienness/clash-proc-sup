@@ -1,0 +1,9 @@
+{
+  "name": "work",
+  "bindings": {
+    "msedge.exe": {"kind": "group", "name": "日本节点"},
+    "chrome.exe": {"kind": "direct"},
+    "ssh.exe": {"kind": "system"},
+    "claude.exe": {"kind": "node", "name": "15 香港 3.79MB/s"}
+  }
+}

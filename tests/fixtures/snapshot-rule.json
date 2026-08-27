@@ -1,0 +1,19 @@
+{
+  "mode": "rule",
+  "node_names": ["15 香港 3.79MB/s"],
+  "group_names": ["日本节点", "节点选择", "手动切换"],
+  "connections": [
+    {
+      "process_name": "msedge.exe",
+      "host": "www.example.com",
+      "chain": ["节点选择", "15 香港 3.79MB/s"]
+    },
+    {
+      "process_name": "spotify.exe",
+      "host": "audio.spotify.com",
+      "chain": ["节点选择"]
+    }
+  ],
+  "tun_excludes": [],
+  "running": ["msedge.exe", "chrome.exe", "ssh.exe", "spotify.exe"]
+}
